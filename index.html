@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon FecaF</title>
+    <link rel="shortcut icon" href="./src/assets/pokeball.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/cards.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>FecaF Tech</h1>
+    </header>
+    
+    <main>
+        <!-- Barra de pesquisa (INICIALMENTE ESCONDIDA) -->
+        <section class="container--pesquisa" id="containerPesquisa" style="display: none;">
+            <input type="text" id="inputPesquisa" placeholder="Digite o nome do Pokémon...">
+            <button id="btnPesquisar">
+                <img src="./src/assets/pesquisa.png" alt="pesquisar" class="pesquisar">
+            </button>
+            <button id="btnVoltar">Voltar</button>
+        </section>
+        
+        <!-- Container dos cards -->
+        <section class="container--cards" id="container--cards"></section>
+        
+        <!-- Botão carregar mais -->
+        <section class="carregar">
+            <button id="btnCarregarMais">Carregar Mais</button>
+        </section>
+    </main>
+    
+    <footer>
+        <p> &copy; Evanildo Leal</p>
+    </footer>
+    
+    <!-- Lupa para abrir pesquisa -->
+    <img src="./src/assets/pesquisa.png" alt="pesquisa" class="lupa" id="btnAbrirPesquisa">
+</body>
+</html>

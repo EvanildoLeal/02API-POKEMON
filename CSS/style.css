@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(../src/assets/bg.gif);
+    background-attachment: fixed;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    padding: 10px;
+}
+
+h1 {
+    height: 80%;
+    color: white;
+    font-size: 50px;
+    text-align: start;
+}
+
+h1:hover {
+    color: rgb(117, 201, 117);
+}
+
+main {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.container--cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px;
+    color: white;
+}
+
+footer {
+    height: 25px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer p {
+    color: white;
+    font-size: 20px;
+}
+
+.card {
+    width: 25%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}   
+
+.lupa {
+    width: 5%;
+    bottom: 5%;
+    right: 30px;
+    cursor: pointer;
+    position: fixed;
+}
+
+.card {
+    width: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.card {
+    width: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+}
+
+.card p {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-transform: capitalize;
+}
+
+.carregar {
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px 0;
+}
+
+.carregar button {
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: chocolate;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+.container--pesquisa {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    width: 60%;
+    height: 50px;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.pesquisar {
+    width: 50px;
+    border-radius: 15px;
+}
+
+.container--pesquisa button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#btnVoltar {
+    width: 100px;
+    height: 50px;
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
